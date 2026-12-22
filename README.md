@@ -2,13 +2,18 @@
 
 > **Read-only archive of released versions of datlechin/flarum-copy-links.** Not for installation: use [Packagist](https://packagist.org/packages/datlechin/flarum-copy-links) or the [upstream repository](https://github.com/flatension/copy-links).
 
-**0** versions archived · Latest: [`v2.0.0`](https://github.com/flarchive/flatension-copy-links/tree/archive/v2.0.0) · License: `MIT` · Flarum: `^2.0`
+**6** versions archived · Latest: [`v2.0.0`](https://github.com/flarchive/flatension-copy-links/tree/archive/v2.0.0) · License: `MIT` · Flarum: `^2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v0.1.0` | 2022-02-05 | `^1.2` | [Browse](https://github.com/flarchive/flatension-copy-links/tree/archive/v0.1.0) |
+| `v0.1.1` | 2022-02-08 | `^1.2` | [Browse](https://github.com/flarchive/flatension-copy-links/tree/archive/v0.1.1) |
+| `v1.0.0` | 2023-12-15 | `^1.2` | [Browse](https://github.com/flarchive/flatension-copy-links/tree/archive/v1.0.0) |
+| `v1.0.1` | 2023-12-17 | `^1.2` | [Browse](https://github.com/flarchive/flatension-copy-links/tree/archive/v1.0.1) |
+| `v2.0.0-beta.1` | 2026-02-24 | `^2.0.0-beta` | [Browse](https://github.com/flarchive/flatension-copy-links/tree/archive/v2.0.0-beta.1) |
+| `v2.0.0` | 2026-12-22 | `^2.0` | [Browse](https://github.com/flarchive/flatension-copy-links/tree/archive/v2.0.0) |
 
 Catalog entry: [packages/flatension-copy-links.json](https://github.com/flarchive/archive-index/blob/main/packages/flatension-copy-links.json)
 
